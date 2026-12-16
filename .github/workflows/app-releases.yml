@@ -4,12 +4,13 @@
 #   https://github.com/<owner>/<repo>/releases/download/local-agent/local-agent.zip
 #   https://github.com/<owner>/<repo>/releases/download/body-tracker/body-tracker.zip
 #   https://github.com/<owner>/<repo>/releases/download/jbeam-editor/jbeam-editor.zip
+#   https://github.com/<owner>/<repo>/releases/download/soccar-planet/soccar-planet.zip (the game updates itself from this)
 name: App releases
 
 on:
   push:
     branches: [main]
-    paths: ["local-agent/**", "body-tracker/**", "jbeam-editor/**", ".github/workflows/app-releases.yml"]
+    paths: ["local-agent/**", "body-tracker/**", "jbeam-editor/**", "soccar-planet/**", ".github/workflows/app-releases.yml"]
   workflow_dispatch:   # Actions tab > App releases > Run workflow: republishes every app
 
 permissions:
@@ -32,6 +33,8 @@ jobs:
             title: Body Tracker
           - app: jbeam-editor
             title: JBeam Editor
+          - app: soccar-planet
+            title: Soccar Planet
     steps:
       - uses: actions/checkout@v4
         with:

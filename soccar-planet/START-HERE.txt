@@ -1,0 +1,45 @@
+SOCCAR PLANET  /  Steam co-op 12119
+
+Extract the folder. Sign into Steam and launch Play.bat. Everyone needs 12119.
+The game updates itself when you open it (a small window shows while it does),
+so everyone stays on the same version. Your saves are never touched.
+Host a lobby. In the Escape menu choose Copy Lobby Code.
+Your friend opens Multiplayer, presses Ctrl+V, then chooses Join Lobby.
+Shift+Insert also works. Use Escape or Resume to return to gameplay.
+Profile.bat starts frame timing. F2 toggles recording in game.
+Share the game ZIP, not your save folder or profiling files.
+
+Classic is the original 32-face planet. Globe 48 has 48 faces total.
+Dodecahedron has 12 pentagons. Each count uses separate offline saves.
+Old prisms are still accessible offline via SoccarPlanet.exe --prism=12
+(replace 12 with the original side count, with its save files alongside).
+
+You can see each other's workshop builds, driving, detached parts and mining.
+Only the owner edits or drives a vehicle. To give someone your active build,
+stop it, exit the seat, stand within 12 m of the intended player and press F3
+while looking around in game. The nearest player receives it. They can aim
+at the seat and press E to drive, or lift the build and edit it.
+Keep other players farther away to avoid sending it to the wrong person.
+
+Spacewar 480 friends playtest. Use with trusted friends only.
+Remote vehicles are visual replicas until handed over. Placed OBJ props stream their geometry automatically to peers. Water, lava and weather
+receive periodic host corrections. Hotbars and some effects are local.
+Online worlds are temporary. Leaving removes your builds, so hand them
+over first if needed. Closing the host ends multiplayer.
+
+
+OBJ props stream automatically; all friends must use protocol 12119.
+
+The model importer accepts OBJ and ASCII/binary STL. Placed STL props share
+automatically with peers. Space-flight controls follow the full camera frame.
+
+Q/E roll left/right in space. On the ground the original controls apply.
+STL defaults to millimeters and OBJ to meters. Override units from the file type
+dropdown. Remove and reimport oversized models. Dimensions are in meters.
+
+TAB > TOOLS. Click a tool or drag it to your hotbar.
+Magma: hold right to pour, left to scoop. Shift + wheel changes volume.
+Digger: hold left. Ctrl + wheel changes radius, Shift + wheel changes power.
+Flashlight: left toggles. Ctrl + wheel changes range, Shift + wheel brightness.
+The light stays on when you switch tools. Select it again to turn it off.
+OBJ/STL: click walls and undersides to mount props. Middle-click to recover.
